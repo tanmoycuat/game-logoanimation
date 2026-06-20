@@ -1,0 +1,9 @@
+{
+  "name": "newsec-logo-animation",
+  "version": "1.0.0",
+  "description": "Newsec animated logo",
+  "main": "embed.html",
+  "scripts": {
+    "start": "npx http-server"
+  }
+}
